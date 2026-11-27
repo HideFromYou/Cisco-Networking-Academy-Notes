@@ -54,7 +54,7 @@ Each block of modules ends with a checkpoint exam, and the course ends with the 
 |---|---|---|
 | 04 | Build a Small Network | ✅ |
 | 07 | Network Access | ⬜ |
-| 11 | The Internet Protocol | ⬜ |
+| 11 | The Internet Protocol | ✅ |
 | 14 | Communication Between Networks | ⬜ |
 | 17 | Protocols for Specific Tasks | ⬜ |
 | 20 | Characteristics of Network Design | ⬜ |
