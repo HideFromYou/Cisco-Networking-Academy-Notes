@@ -15,10 +15,10 @@ Notes from Cisco Networking Academy's **Networking Essentials** course (94), tak
 | 07 | The Access Layer | ✅ |
 | 08 | The Internet Protocol | ✅ |
 | 09 | IPv4 and Network Segmentation | ✅ |
-| 10 | IPv6 Addressing Formats and Rules | ⬜ |
-| 11 | Dynamic Addressing with DHCP | ⬜ |
-| 12 | Gateways to Other Networks | ⬜ |
-| 13 | The ARP Process | ⬜ |
+| 10 | IPv6 Addressing Formats and Rules | ✅ |
+| 11 | Dynamic Addressing with DHCP | ✅ |
+| 12 | Gateways to Other Networks | ✅ |
+| 13 | The ARP Process | ✅ |
 | 14 | Routing Between Networks | ⬜ |
 | 15 | TCP and UDP | ⬜ |
 | 16 | Application Layer Services | ⬜ |
