@@ -11,7 +11,7 @@ This repository contains my notes, key concepts, and practical takeaways while p
 
 | Program | Description | Status |
 |---|---|---|
-| [Networking Essentials](Networking-Essentials) | 39 modules, 48 labs (Cisco Packet Tracer), CCST Networking prep; Modules 01–13 documented | 🟡 In progress |
+| [Networking Essentials](Networking-Essentials) | 39 modules, 48 labs (Cisco Packet Tracer), CCST Networking prep; Modules 01–14 documented | 🟡 In progress |
 ## Approach
 
 For each module, I document:
