@@ -19,8 +19,8 @@ Notes from Cisco Networking Academy's **Networking Essentials** course (94), tak
 | 11 | Dynamic Addressing with DHCP | ✅ |
 | 12 | Gateways to Other Networks | ✅ |
 | 13 | The ARP Process | ✅ |
-| 14 | Routing Between Networks | ⬜ |
-| 15 | TCP and UDP | ⬜ |
+| 14 | Routing Between Networks | ✅ |
+| 15 | TCP and UDP | 🟡 In progress (91%) |
 | 16 | Application Layer Services | ⬜ |
 | 17 | Network Testing Utilities | ⬜ |
 | 18 | Network Design | ⬜ |
@@ -55,7 +55,7 @@ Each block of modules ends with a checkpoint exam, and the course ends with the 
 | 04 | Build a Small Network | ✅ |
 | 07 | Network Access | ⬜ |
 | 11 | The Internet Protocol | ✅ |
-| 14 | Communication Between Networks | ⬜ |
+| 14 | Communication Between Networks | ✅ |
 | 17 | Protocols for Specific Tasks | ⬜ |
 | 20 | Characteristics of Network Design | ⬜ |
 | 23 | Network Addressing | ⬜ |
@@ -108,3 +108,6 @@ Modules unlock in batches (NKUA timetable). Live sessions are Wednesdays, 19:00-
 - ICMP ping tests IP reachability, while HTTP browsing tests application-layer communication over a TCP connection.
 - IPv4 supports unicast, broadcast, and multicast. RFC 1918 defines private address blocks, while NAT/PAT enable private networks to communicate through public IPv4 addressing.
 - Routers separate broadcast domains. Subnetting reduces broadcast-domain size and supports performance and security policies.
+- TCP provides reliable, ordered delivery using acknowledgments, sequence information, and retransmissions; UDP provides best-effort delivery with lower overhead for delay-sensitive applications.
+- TCP and UDP port numbers identify application services and distinguish simultaneous conversations. A socket combines an IP address and port; a socket pair identifies both endpoints.
+- `netstat` displays active network connections, local and remote addresses/ports, protocols, and connection states; `netstat -n` displays numeric addresses and ports.
