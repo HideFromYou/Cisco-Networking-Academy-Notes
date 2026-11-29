@@ -20,7 +20,7 @@ Notes from Cisco Networking Academy's **Networking Essentials** course (94), tak
 | 12 | Gateways to Other Networks | ✅ |
 | 13 | The ARP Process | ✅ |
 | 14 | Routing Between Networks | ✅ |
-| 15 | TCP and UDP | 🟡 In progress (91%) |
+| 15 | TCP and UDP | ✅ |
 | 16 | Application Layer Services | ⬜ |
 | 17 | Network Testing Utilities | ⬜ |
 | 18 | Network Design | ⬜ |
