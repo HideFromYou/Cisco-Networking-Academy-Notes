@@ -1,6 +1,6 @@
 # Module 18 – Network Design
 
-<badge>In progress</badge>
+**Status: In progress**
 
 ## 18.0 Introduction
 
