@@ -21,9 +21,9 @@ Notes from Cisco Networking Academy's **Networking Essentials** course (94), tak
 | 13 | The ARP Process | ✅ |
 | 14 | Routing Between Networks | ✅ |
 | 15 | TCP and UDP | ✅ |
-| 16 | Application Layer Services | ⬜ |
-| 17 | Network Testing Utilities | ⬜ |
-| 18 | Network Design | ⬜ |
+| 16 | Application Layer Services | ✅ |
+| 17 | Network Testing Utilities | ✅ |
+| 18 | Network Design | 🟡 In progress (18.0 Introduction) |
 | 19 | Cloud and Virtualization | ⬜ |
 | 20 | Number Systems | ⬜ |
 | 21 | Ethernet Switching | ⬜ |
@@ -56,7 +56,7 @@ Each block of modules ends with a checkpoint exam, and the course ends with the 
 | 07 | Network Access | ✅ |
 | 11 | The Internet Protocol | ✅ |
 | 14 | Communication Between Networks | ✅ |
-| 17 | Protocols for Specific Tasks | ⬜ |
+| 17 | Protocols for Specific Tasks | 🟡 Worked through; final result not recorded |
 | 20 | Characteristics of Network Design | ⬜ |
 | 23 | Network Addressing | ⬜ |
 | 26 | ARP, DNS, DHCP and the Transport Layer | ⬜ |
@@ -92,7 +92,10 @@ Modules unlock in batches (NKUA timetable). Live sessions are Wednesdays, 19:00-
 
 ## Skills Practiced
 
-*(updated as modules are completed)*
+- Understanding application-layer services and common protocols (DNS, HTTP/HTTPS, FTP, SMTP, POP3, IMAP).
+- Breaking down URL components (scheme, hostname, path, fragment).
+- Using Windows network utilities: `ping`, `tracert`, `netstat`, and `ipconfig`.
+- Inspecting DNS resolver cache with `ipconfig /displaydns` and clearing it with `ipconfig /flushdns`.
 
 ## Key Takeaways
 
@@ -111,3 +114,8 @@ Modules unlock in batches (NKUA timetable). Live sessions are Wednesdays, 19:00-
 - TCP provides reliable, ordered delivery using acknowledgments, sequence information, and retransmissions; UDP provides best-effort delivery with lower overhead for delay-sensitive applications.
 - TCP and UDP port numbers identify application services and distinguish simultaneous conversations. A socket combines an IP address and port; a socket pair identifies both endpoints.
 - `netstat` displays active network connections, local and remote addresses/ports, protocols, and connection states; `netstat -n` displays numeric addresses and ports.
+- Application-layer services include DNS for name resolution, HTTP/HTTPS for web resources, FTP for file transfer, and SMTP/POP3/IMAP for email.
+- A URL identifies the scheme/protocol, host/domain, and resource path; it may also include a fragment.
+- `ping` tests reachability with ICMP, `tracert` displays responding hops along a route, and `ipconfig` displays local TCP/IP configuration.
+- `ipconfig /displaydns` displays the local DNS cache, while `ipconfig /flushdns` clears it.
+- Reliable network design considers fault tolerance, scalability, QoS, and security; hierarchical design supports structured growth.
